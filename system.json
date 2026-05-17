@@ -1,0 +1,18 @@
+{
+  "system": "multi-tenant-systems",
+  "role": "core",
+  "related": [
+    "analytics-tracker",
+    "analytics-funnel",
+    "analytics-cohort",
+    "analytics-dashboard",
+    "analytics-reporter",
+    "analytics-exporter",
+    "analytics-segmenter",
+    "learning-courses",
+    "learning-quizzes",
+    "learning-certificates",
+    "learning-assignments",
+    "learning-discussions"
+  ]
+}
